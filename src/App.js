@@ -1096,17 +1096,6 @@ function App() {
                 display: 'none',
               }} 
             />
-            <Typography variant="h6" sx={{ 
-              fontWeight: 700, 
-              color: '#1e293b',
-              letterSpacing: '-0.5px',
-              background: 'linear-gradient(135deg, #1e293b, #475569)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              display: { xs: 'none', sm: 'block' },
-            }}>
-              PetMarket
-            </Typography>
           </Box>
           
           <Box sx={{ flexGrow: 1 }} />
@@ -3075,5 +3064,4 @@ function App() {
     </Box>
   );
 }
-
 export default App;
